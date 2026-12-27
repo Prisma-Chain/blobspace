@@ -1,0 +1,202 @@
+{
+  "day": "2026-12-27",
+  "shape": {
+    "network": "mainnet",
+    "from": 17194917,
+    "to": 17195516,
+    "blocks_sampled": 600,
+    "namespaces": [
+      {
+        "namespace": "eclipse",
+        "namespace_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAGVjbGlwc2U=",
+        "blobs": 4800,
+        "bytes": 12846127,
+        "avg_blob": 2676.2764583333333,
+        "padding": 0.07568972896088866,
+        "fee_utia": 510572.9999999982,
+        "signers": 1,
+        "pfbs": 80
+      },
+      {
+        "namespace": "48ebd3411d6431afa0c5",
+        "namespace_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAEjr00EdZDGvoMU=",
+        "blobs": 952,
+        "bytes": 12203629,
+        "avg_blob": 12818.938025210084,
+        "padding": 0.02214448534902902,
+        "fee_utia": 471782.9999999999,
+        "signers": 1,
+        "pfbs": 149
+      },
+      {
+        "namespace": "e46be6c46b561c088e65",
+        "namespace_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAORr5sRrVhwIjmU=",
+        "blobs": 16981,
+        "bytes": 6401837,
+        "avg_blob": 377,
+        "padding": 0.21129707112970708,
+        "fee_utia": 362431.99999997497,
+        "signers": 1,
+        "pfbs": 26
+      },
+      {
+        "namespace": "relay-data",
+        "namespace_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAHJlbGF5LWRhdGE=",
+        "blobs": 600,
+        "bytes": 6057241,
+        "avg_blob": 10095.401666666667,
+        "padding": 0.028835402407212385,
+        "fee_utia": 365451,
+        "signers": 1,
+        "pfbs": 600
+      },
+      {
+        "namespace": "46023b2bfb8ba6dc6fdc",
+        "namespace_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAEYCOyv7i6bcb9w=",
+        "blobs": 15,
+        "bytes": 1466465,
+        "avg_blob": 97764.33333333333,
+        "padding": 0.0024319066147859836,
+        "fee_utia": 58264,
+        "signers": 2,
+        "pfbs": 15
+      },
+      {
+        "namespace": "29c64dc5dca4a4677a77",
+        "namespace_b64": "AAAAAAAAAAAAAAAAAAAAAAAAACnGTcXcpKRnenc=",
+        "blobs": 1287,
+        "bytes": 482625,
+        "avg_blob": 375,
+        "padding": 0.2154811715481172,
+        "fee_utia": 69467.99999999968,
+        "signers": 1,
+        "pfbs": 149
+      },
+      {
+        "namespace": "0dee3773755098fc",
+        "namespace_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAAADe43c3VQmPw=",
+        "blobs": 4,
+        "bytes": 478866,
+        "avg_blob": 119716.5,
+        "padding": 0.001476310225325017,
+        "fee_utia": 17516,
+        "signers": 1,
+        "pfbs": 4
+      },
+      {
+        "namespace": "daproxtest",
+        "namespace_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAGRhcHJveHRlc3Q=",
+        "blobs": 282,
+        "bytes": 288768,
+        "avg_blob": 1024,
+        "padding": 0.289875173370319,
+        "fee_utia": 77268,
+        "signers": 1,
+        "pfbs": 282
+      },
+      {
+        "namespace": "ca1de12a2bf10ef20a85",
+        "namespace_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAMod4Sor8Q7yCoU=",
+        "blobs": 1,
+        "bytes": 213704,
+        "avg_blob": 213704,
+        "padding": 0.0014018429562063783,
+        "fee_utia": 7578,
+        "signers": 1,
+        "pfbs": 1
+      },
+      {
+        "namespace": "866269ddf77dbc40ed9d",
+        "namespace_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAIZiad33fbxA7Z0=",
+        "blobs": 3,
+        "bytes": 101792,
+        "avg_blob": 33930.666666666664,
+        "padding": 0.0037192185726030447,
+        "fee_utia": 4383,
+        "signers": 1,
+        "pfbs": 3
+      },
+      {
+        "namespace": "relay-dev1",
+        "namespace_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAHJlbGF5LWRldjE=",
+        "blobs": 600,
+        "bytes": 7800,
+        "avg_blob": 13,
+        "padding": 0.9728033472803347,
+        "fee_utia": 142800,
+        "signers": 1,
+        "pfbs": 600
+      },
+      {
+        "namespace": "solaxy-sov",
+        "namespace_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAHNvbGF4eS1zb3Y=",
+        "blobs": 600,
+        "bytes": 7800,
+        "avg_blob": 13,
+        "padding": 0.9728033472803347,
+        "fee_utia": 185539,
+        "signers": 1,
+        "pfbs": 600
+      },
+      {
+        "namespace": "7b00000000000001e4",
+        "namespace_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAB7AAAAAAAAAeQ=",
+        "blobs": 6,
+        "bytes": 3018,
+        "avg_blob": 503,
+        "padding": 0.42819249715801444,
+        "fee_utia": 2000,
+        "signers": 1,
+        "pfbs": 6
+      },
+      {
+        "namespace": "0a312b9016d7ca3339b6",
+        "namespace_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAAoxK5AW18ozObY=",
+        "blobs": 3,
+        "bytes": 1783,
+        "avg_blob": 594.3333333333334,
+        "padding": 0.06941544885177453,
+        "fee_utia": 726,
+        "signers": 1,
+        "pfbs": 3
+      },
+      {
+        "namespace": "joy80mvp12",
+        "namespace_b64": "AAAAAAAAAAAAAAAAAAAAAAAAAGpveTgwbXZwMTI=",
+        "blobs": 1,
+        "bytes": 957,
+        "avg_blob": 957,
+        "padding": 0.0031250000000000444,
+        "fee_utia": 336,
+        "signers": 1,
+        "pfbs": 1
+      }
+    ]
+  },
+  "quote_1mb": {
+    "bytes": 1000000,
+    "network": "mainnet",
+    "celestia": {
+      "pfbs": 1,
+      "shares": 2075,
+      "gas": 8574900,
+      "gas_price_utia": 0.004004,
+      "fee_tia": 0.034334,
+      "usd": 0.008359
+    },
+    "ethereum_blobs": {
+      "blobs": 8,
+      "blob_gas": 1048576,
+      "blob_base_fee_wei": 2930436,
+      "fee_eth": 0.000004994815,
+      "usd": 0.007960
+    },
+    "ethereum_calldata": {
+      "gas": 40021000,
+      "blocks": 1,
+      "base_fee_wei": 45762126,
+      "fee_eth": 0.001831466135,
+      "usd": 2.918863
+    }
+  }
+}
